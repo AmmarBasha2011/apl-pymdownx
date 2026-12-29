@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pymdownx للغة APL
 
 إضافات Markdown. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymdownx`.
